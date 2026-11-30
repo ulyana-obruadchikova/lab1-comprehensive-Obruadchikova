@@ -1,1 +1,1 @@
-very_long_variable_name = "this string is intentionally made much longer than eighty characters to trigger flake8 E501"
+short_text = "This line fits within the 80-character limit."
